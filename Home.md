@@ -4,3 +4,9 @@
 - [Analyse]()
 
 - [Ontwerpen]()
+
+- [Bouwen]()
+
+- [Integreren]()
+
+- [Testen]()
